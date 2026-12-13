@@ -21,9 +21,9 @@ Welcome to my **UTM Data Engineering (2026/2027)** repository! This space docume
 | **SCSC1013-01** | [Computer System and Organization](./SCSC1013%20-%20Computer%20System%20Organization) |
 | **SCSE1013-07** |[Fundamental Programming Concept](./SCSE1013%20-%20Fundamental%20Programming%20Concept) |
 | **SCSS1013-03** | [Discrete Structure](./SCSS1013%20-%20Discrete%20Structure) |
-| **SCST1053-03** | [Introduction to Cloud Computing](./SCST1053-Introduction-to-Cloud-Computing) |
-| **SCST1133-01** | [Data Engineering Ecosystem](./SCST1133-Data-Engineering-Ecosystem) |
-| **ULRS1122-24** | [Malaysian Nation-State Aspiration](./ULRS1122-Malaysian-Nation-State-Aspiration) |
+| **SCST1053-03** |[Introduction to Cloud Computing](./SCST1053%20-%20Introduction%20to%20Cloud%20Computing) |
+| **SCST1133-01** | [Data Engineering Ecosystem](./SCST1133%20-%20Data%20Engineering%20Ecosystem) |
+| **ULRS1122-24** | [Malaysian Nation-State Aspiration](./ULRS1122%20-%20Malaysian%20Nation-State%20Aspiration) |
 
 ---
 
