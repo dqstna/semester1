@@ -19,8 +19,8 @@ Welcome to my **UTM Data Engineering (2026/2027)** repository! This space docume
 | Course Code | Course Name |
 | :--- | :--- |
 | **SCSC1013-01** | [Computer System and Organization](./SCSC1013%20-%20Computer%20System%20Organization) |
-| **SCSE1013-07** | [Fundamental Programming Concepts](./SCSE1013-Fundamental-Programming-Concepts) |
-| **SCSS1013-03** | [Discrete Structure](./SCSS1013-Discrete-Structure) |
+| **SCSE1013-07** | [Fundamental Programming Concepts](./SCSE1013%20-%20Fundamental%20Programming%20Concepts) |
+| **SCSS1013-03** | [Discrete Structure](./SCSS1013%20-%20Discrete%20Structure) |
 | **SCST1053-03** | [Introduction to Cloud Computing](./SCST1053-Introduction-to-Cloud-Computing) |
 | **SCST1133-01** | [Data Engineering Ecosystem](./SCST1133-Data-Engineering-Ecosystem) |
 | **ULRS1122-24** | [Malaysian Nation-State Aspiration](./ULRS1122-Malaysian-Nation-State-Aspiration) |
