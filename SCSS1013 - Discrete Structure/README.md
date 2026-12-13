@@ -3,8 +3,8 @@
 Welcome to my repository folder for **SCSS1013**.
 
 ### 📂 Contents
-- **📝 Notes:** Lecture summaries and key concepts
-- **💻 Exercises:** Lab sheets, coding tasks, and problem sets
+- **📝 [Notes](./Notes):** Lecture summaries and key concepts
+- **💻 [Exercises](./Exercises):** Lab sheets, coding tasks, and problem sets
 
 ---
 [⬅️ Back to Main Profile](../README.md)
